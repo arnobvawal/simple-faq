@@ -1,0 +1,162 @@
+.faq-page {
+  min-height: calc(100vh - 42px);
+  background: #ffffff;
+  color: #111827;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.not-found-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  text-align: center;
+}
+
+.not-found-page h1 {
+  margin: 0 0 12px;
+  font-size: 32px;
+}
+
+.not-found-page p {
+  margin: 0 0 20px;
+}
+
+.not-found-page a {
+  color: #4d78ff;
+}
+
+.faq-header {
+  height: 240px;
+  box-sizing: border-box;
+  background: #f8f9fb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-top: 56px;
+}
+
+.faq-header h1 {
+  margin: 0;
+  font-size: 36px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -1.1px;
+}
+
+.faq-header p {
+  margin: 14px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.faq-content {
+  width: 600px;
+  max-width: calc(100% - 36px);
+  margin: 0 auto;
+  padding-top: 44px;
+  padding-bottom: 20px;
+}
+
+.faq-item {
+  padding: 0 0 28px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #d4d4d4;
+}
+
+.faq-item:last-child {
+  border-bottom: 0;
+  margin-bottom: 0;
+}
+
+.faq-item h2 {
+  margin: 0 0 24px;
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.faq-item p,
+.faq-item li {
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.faq-item p {
+  margin: 0 0 16px;
+}
+
+.faq-item ol,
+.faq-item ul {
+  margin: 0 0 16px;
+  padding-left: 24px;
+}
+
+.faq-item ol {
+  padding-left: 20px;
+}
+
+.faq-item li {
+  padding-left: 4px;
+  margin: 8px 0;
+}
+
+.faq-item ul li {
+  padding-left: 1px;
+  margin: 7px 0;
+}
+
+.faq-item strong {
+  font-weight: 700;
+}
+
+.faq-item a,
+.author-info a {
+  color: #4d78ff;
+  text-decoration: none;
+}
+
+.author-info {
+  min-height: 42px;
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px 16px;
+  color: #4b5563;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+}
+
+.author-info a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+@media (max-width: 700px) {
+  .faq-header {
+    height: 216px;
+    padding: 48px 20px 0;
+  }
+
+  .faq-header h1 {
+    max-width: 340px;
+    font-size: 36px;
+  }
+
+  .faq-content {
+    width: 340px;
+    max-width: calc(100% - 36px);
+    padding-top: 52px;
+  }
+
+  .faq-item {
+    padding-bottom: 24px;
+    margin-bottom: 28px;
+  }
+}
